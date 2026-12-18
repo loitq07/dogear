@@ -81,11 +81,56 @@
       r.hidden=!ok;if(ok)shown++;
     });
     var c=document.querySelector('[data-compare-count]');
-    if(c)c.textContent=shown+' / '+rows.length;
+    if(c){c.setAttribute('data-count-n',shown+' / '+rows.length);
+      var l=document.documentElement.lang==='vi';
+      c.textContent=(l?c.getAttribute('data-count-vi'):c.getAttribute('data-count-en')).replace('{n}',shown+' / '+rows.length);}
     var e=document.querySelector('[data-compare-empty]');
     if(e)e.hidden=shown>0;
   }
   boxes.forEach(function(b){b.addEventListener('change',run);});
   if(groupSel)groupSel.addEventListener('change',run);
   run();
+})();
+// v3: bilingual <option> labels, compare count language, more-specs rows
+(function(){
+  function lang(){return document.documentElement.lang==='vi'?'vi':'en';}
+  function applyOptions(){
+    var l=lang();
+    document.querySelectorAll('option[data-en]').forEach(function(o){
+      o.textContent = l==='vi' ? o.getAttribute('data-vi') : o.getAttribute('data-en');
+    });
+    document.querySelectorAll('[data-count-en]').forEach(function(el){
+      var n=el.getAttribute('data-count-n')||'';
+      el.textContent = (l==='vi'?el.getAttribute('data-count-vi'):el.getAttribute('data-count-en')).replace('{n}',n);
+    });
+    document.querySelectorAll('.more-btn').forEach(function(b){
+      var open=b.getAttribute('aria-expanded')==='true';
+      b.textContent = open ? (l==='vi'?'Thu gọn':'Less specs') : (l==='vi'?'Thông số thêm':'More specs');
+    });
+  }
+  document.querySelectorAll('.langtoggle button').forEach(function(b){
+    b.addEventListener('click',function(){setTimeout(applyOptions,0);});
+  });
+  applyOptions();
+  document.querySelectorAll('.more-btn').forEach(function(b){
+    b.addEventListener('click',function(){
+      var row=document.getElementById(b.getAttribute('data-target'));
+      if(!row)return;
+      var open=row.hidden;
+      row.hidden=!open;
+      b.setAttribute('aria-expanded',open?'true':'false');
+      applyOptions();
+    });
+  });
+  // keep more-rows in sync with compare filtering: hide detail row when its device row hides
+  var rows=document.querySelectorAll('[data-device]');
+  if(rows.length && window.MutationObserver){
+    var obs=new MutationObserver(function(){
+      rows.forEach(function(r){
+        var d=document.getElementById('more-'+r.getAttribute('data-device'));
+        if(d && r.hidden) d.hidden=true;
+      });
+    });
+    rows.forEach(function(r){obs.observe(r,{attributes:true,attributeFilter:['hidden']});});
+  }
 })();
