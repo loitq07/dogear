@@ -15,12 +15,13 @@
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/dogear/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/dogear/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Dogear RSS" href="/dogear/feed.xml">
 </head>
 <body>
 <header class="site"><div class="nav">
 <a class="brand" href="/dogear/">Dogear <span></span></a>
 <button class="menu-btn" aria-expanded="false" aria-label="Menu">☰</button>
-<nav class="main"><a href="/dogear/" aria-current="page"><span data-lang="en">Home</span><span data-lang="vi" hidden>Trang chủ</span></a><a href="/dogear/sticky/"><span data-lang="en">Sticky</span><span data-lang="vi" hidden>Sticky</span></a><a href="/dogear/compare/"><span data-lang="en">Compare</span><span data-lang="vi" hidden>So sánh</span></a><a href="/dogear/guides/"><span data-lang="en">Guides</span><span data-lang="vi" hidden>Hướng dẫn</span></a><a href="/dogear/blog/"><span data-lang="en">Blog</span><span data-lang="vi" hidden>Blog</span></a><a href="/dogear/about/"><span data-lang="en">About</span><span data-lang="vi" hidden>Giới thiệu</span></a></nav>
+<nav class="main"><a href="/dogear/best-pocket-epaper/"><span data-lang="en">Best</span><span data-lang="vi" hidden>Tốt nhất</span></a><a href="/dogear/compare/"><span data-lang="en">Compare</span><span data-lang="vi" hidden>So sánh</span></a><a href="/dogear/reviews/"><span data-lang="en">Reviews</span><span data-lang="vi" hidden>Đánh giá</span></a><a href="/dogear/guides/"><span data-lang="en">Guides</span><span data-lang="vi" hidden>Hướng dẫn</span></a><a href="/dogear/blog/"><span data-lang="en">Blog</span><span data-lang="vi" hidden>Blog</span></a><a href="/dogear/about/"><span data-lang="en">About</span><span data-lang="vi" hidden>Giới thiệu</span></a></nav>
 <div class="langtoggle" role="group" aria-label="Language">
 <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
 <button type="button" data-set-lang="vi" aria-pressed="false">VI</button>
@@ -28,26 +29,77 @@
 </div></header>
 <main><div class="wrap"><section class="hero">
 <div><div data-lang="en"><p class="eyebrow">E-paper, slowly</p>
-<h1>A small calm screen for notes and reading</h1>
-<p class="lede">This site is my notebook about e-paper devices that do less, on purpose. It starts with the reTerminal Sticky, a magnetic e-paper note display, and the free CrossNext firmware I maintain to turn it into a pocket reader.</p>
-<p>No glowing feed, no badges, no urgency. Just a screen that shows one thing at a time and then sits quietly where you stuck it.</p></div><div data-lang="vi" hidden><p class="eyebrow">Giấy điện tử, chậm rãi</p>
-<h1>Một màn hình nhỏ, tĩnh, cho ghi chú và đọc sách</h1>
-<p class="lede">Trang này là cuốn sổ ghi chép của mình về những thiết bị giấy điện tử cố tình làm ít việc hơn. Nó bắt đầu với reTerminal Sticky, một màn hình ghi chú giấy điện tử có nam châm, và firmware CrossNext miễn phí mình phát triển để biến nó thành máy đọc sách bỏ túi.</p>
-<p>Không bảng tin phát sáng, không huy hiệu thông báo, không hối thúc. Chỉ một màn hình hiện một thứ tại một thời điểm, rồi nằm yên ở chỗ bạn đã dán nó.</p></div>
+<h1>Pocket e-paper, honestly compared</h1>
+<p class="lede">Dogear is a one-person notebook about small e-paper devices that do less, on purpose: what to buy, what to skip, and how to live with the one you chose.</p>
+<p class="proof">By Lợi, maintainer of the free CrossNext firmware for the reTerminal Sticky · Updated 18 Dec 2026 · <a href="/dogear/how-i-test/">How I test</a></p></div><div data-lang="vi" hidden><p class="eyebrow">Giấy điện tử, chậm rãi</p>
+<h1>Giấy điện tử bỏ túi, so sánh thẳng thắn</h1>
+<p class="lede">Dogear là cuốn sổ của một người về những thiết bị giấy điện tử nhỏ cố tình làm ít việc hơn: nên mua máy nào, bỏ qua máy nào, và sống cùng máy đã chọn ra sao.</p>
+<p class="proof">Bởi Lợi, người phát triển firmware CrossNext miễn phí cho reTerminal Sticky · Cập nhật 18/12/2026 · <a href="/dogear/how-i-test/">Cách mình kiểm tra</a></p></div>
 <div class="btnrow">
-<a class="btn" href="/dogear/sticky/"><span data-lang="en">Meet the Sticky</span><span data-lang="vi" hidden>Tìm hiểu Sticky</span></a>
-<a class="btn ghost" href="/dogear/blog/why-i-built-crossnext-for-the-sticky/"><span data-lang="en">Why I built CrossNext</span><span data-lang="vi" hidden>Vì sao mình làm CrossNext</span></a>
+<a class="btn" href="/dogear/best-pocket-epaper/"><span data-lang="en">Best pocket e-paper</span><span data-lang="vi" hidden>Máy giấy điện tử bỏ túi tốt nhất</span></a>
+<a class="btn ghost" href="/dogear/compare/"><span data-lang="en">Compare all devices</span><span data-lang="vi" hidden>So sánh mọi máy</span></a>
 </div></div>
 <div class="device-art"><img src="/dogear/assets/sticky.svg" alt="reTerminal Sticky illustration" style="width:100%"></div>
 </section>
 
-<section class="block"><h2><span data-lang="en">The idea</span><span data-lang="vi" hidden>Ý tưởng</span></h2>
-<div data-lang="en"><p>Phones are wonderful and exhausting. E-paper is the opposite trade: slow, monochrome, hard to read in the dark, and strangely restful. A note on the fridge, a chapter in a queue, a highlight waiting on the sleep screen. This site explores where that trade is worth it, and where it honestly is not.</p></div><div data-lang="vi" hidden><p>Điện thoại rất tiện và cũng rất mệt. Giấy điện tử là đánh đổi ngược lại: chậm, đơn sắc, khó đọc trong bóng tối, và kỳ lạ là rất dễ chịu. Một ghi chú trên tủ lạnh, một chương sách lúc xếp hàng, một đoạn highlight chờ trên màn hình ngủ. Trang này tìm hiểu khi nào đánh đổi đó đáng giá, và khi nào thì thẳng thắn là không.</p></div>
-<div class="cards">
-<div class="card"><h3><span data-lang="en">Read</span><span data-lang="vi" hidden>Đọc</span></h3><p><span data-lang="en">CrossNext reads EPUB, TXT, Markdown and XTC books, with bookmarks, progress and sleep-screen highlights, in English, Vietnamese and Spanish.</span><span data-lang="vi" hidden>CrossNext đọc sách EPUB, TXT, Markdown và XTC, có đánh dấu trang, tiến độ đọc và highlight trên màn hình ngủ, với giao diện tiếng Anh, tiếng Việt và tiếng Tây Ban Nha.</span></p><p><a href="/dogear/guides/getting-books-on/"><span data-lang="en">Getting books on</span><span data-lang="vi" hidden>Đưa sách vào máy</span></a></p></div>
-<div class="card"><h3><span data-lang="en">Study</span><span data-lang="vi" hidden>Học</span></h3><p><span data-lang="en">Flashcards with spaced repetition, vocabulary review, Anki import and dictionary lookup, on a screen that cannot open a social feed.</span><span data-lang="vi" hidden>Thẻ ghi nhớ với lặp lại ngắt quãng, ôn từ vựng, nhập Anki và tra từ điển, trên một màn hình không mở được mạng xã hội.</span></p><p><a href="/dogear/guides/using-crossnext-daily/"><span data-lang="en">Using CrossNext daily</span><span data-lang="vi" hidden>Dùng CrossNext hằng ngày</span></a></p></div>
-<div class="card"><h3><span data-lang="en">Compare honestly</span><span data-lang="vi" hidden>So sánh thẳng thắn</span></h3><p><span data-lang="en">The Sticky loses to a Kindle at night and to a reMarkable for handwriting. The comparison page says so, with checked specs and sources.</span><span data-lang="vi" hidden>Sticky thua Kindle khi đọc ban đêm và thua reMarkable khi viết tay. Trang so sánh nói rõ điều đó, kèm thông số đã kiểm tra và nguồn.</span></p><p><a href="/dogear/compare/"><span data-lang="en">Compare devices</span><span data-lang="vi" hidden>So sánh các máy</span></a></p></div>
+<section class="block"><h2><span data-lang="en">Start here</span><span data-lang="vi" hidden>Bắt đầu ở đây</span></h2>
+<div class="cards paths">
+<div class="card"><span class="tag">1</span><h3><a class="title" href="/dogear/guides/choose-your-e-paper-device/"><span data-lang="en">Should I buy pocket e-paper?</span><span data-lang="vi" hidden>Có nên mua giấy điện tử bỏ túi?</span></a></h3><p><span data-lang="en">The honest case for and against a tiny calm screen, before any product names.</span><span data-lang="vi" hidden>Lý lẽ thẳng thắn ủng hộ và phản đối một màn hình nhỏ tĩnh, trước khi nhắc tên sản phẩm nào.</span></p></div>
+<div class="card"><span class="tag">2</span><h3><a class="title" href="/dogear/best-pocket-epaper/"><span data-lang="en">Which one should I buy?</span><span data-lang="vi" hidden>Nên mua máy nào?</span></a></h3><p><span data-lang="en">A short shortlist with who each pick is for, who should skip it, and prices checked 18 Dec 2026.</span><span data-lang="vi" hidden>Danh sách ngắn gọn với máy hợp với ai, ai nên bỏ qua, giá kiểm tra 18/12/2026.</span></p></div>
+<div class="card"><span class="tag">3</span><h3><a class="title" href="/dogear/guides/install-crossnext/"><span data-lang="en">I own a Sticky</span><span data-lang="vi" hidden>Mình đã có Sticky</span></a></h3><p><span data-lang="en">Install CrossNext, get books on, and use it day to day. Step-by-step guides, warnings first.</span><span data-lang="vi" hidden>Cài CrossNext, đưa sách vào máy và dùng hằng ngày. Hướng dẫn từng bước, cảnh báo trước.</span></p></div>
 </div></section>
+
+<section class="block"><h2><span data-lang="en">Current shortlist</span><span data-lang="vi" hidden>Danh sách rút gọn hiện tại</span></h2>
+<p class="disclosure"><span data-lang="en">Disclosure: I maintain the free CrossNext firmware for the reTerminal Sticky and I am a Seeed Studio affiliate. The Sticky buy link on this page is my affiliate link (coupon F4YQTP65 takes 5% off); other price links are not affiliate links. No brand pays for a verdict here. See <a href="/dogear/how-i-test/">how I test and how the money works</a>.</span><span data-lang="vi" hidden>Công khai: mình phát triển firmware CrossNext miễn phí cho reTerminal Sticky và là affiliate của Seeed Studio. Link mua Sticky trên trang này là link affiliate của mình (mã F4YQTP65 giảm 5%); các link giá khác không phải link affiliate. Không hãng nào trả tiền cho nhận xét ở đây. Xem <a href="/dogear/how-i-test/">cách mình kiểm tra và cách kiếm tiền</a>.</span></p>
+<div class="cards"><article class="card pick">
+<span class="tag"><span data-lang="en">Best calm note + pocket reader</span><span data-lang="vi" hidden>Ghi chú tĩnh + đọc bỏ túi tốt nhất</span></span>
+<h3>reTerminal Sticky</h3>
+<p><span data-lang="en">The cheapest way into pocket e-paper, and the only one that is also a magnetic fridge note. With CrossNext it reads, studies and shows highlights on the sleep screen.</span><span data-lang="vi" hidden>Cách rẻ nhất để bước vào giấy điện tử bỏ túi, và là máy duy nhất cũng là ghi chú nam châm trên tủ lạnh. Với CrossNext nó đọc sách, học tập và hiện highlight trên màn hình ngủ.</span></p>
+<p><strong><span data-lang="en">Who it is for</span><span data-lang="vi" hidden>Hợp với ai</span>:</strong> <span data-lang="en">Daylight readers, tinkerers, Vietnamese ebook readers, households that live by fridge notes.</span><span data-lang="vi" hidden>Người đọc ban ngày, thích vọc, đọc sách tiếng Việt, nhà sống nhờ ghi chú tủ lạnh.</span><br>
+<strong><span data-lang="en">Who should skip it</span><span data-lang="vi" hidden>Ai nên bỏ qua</span>:</strong> <span data-lang="en">Night readers (no frontlight), stylus writers, anyone who wants a bookstore.</span><span data-lang="vi" hidden>Người đọc đêm (không đèn nền), viết bút, ai muốn hiệu sách sẵn.</span></p>
+<p class="meta"><span data-lang="en">$49.90 at Seeed</span><span data-lang="vi" hidden>49,90 USD tại Seeed</span> · <span data-lang="en">checked 18 Dec 2026</span><span data-lang="vi" hidden>kiểm tra 18/12/2026</span></p>
+<div class="btnrow"><a class="btn ghost small-btn" href="/dogear/reviews/reterminal-sticky/"><span data-lang="en">Read review</span><span data-lang="vi" hidden>Đọc đánh giá</span></a><a class="btn ghost small-btn" href="https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html?sensecap_affiliate=ErLqLjn&referring_service=link" rel="sponsored noopener"><span data-lang="en">Check price</span><span data-lang="vi" hidden>Kiểm tra giá</span></a></div>
+</article><article class="card pick">
+<span class="tag"><span data-lang="en">Best pocket reader, day and night</span><span data-lang="vi" hidden>Máy đọc bỏ túi tốt nhất, cả ngày lẫn đêm</span></span>
+<h3>Xteink X4 Pro</h3>
+<p><span data-lang="en">The better pure reader: bigger screen than the Sticky and a warm/cool frontlight, so it works in bed. You pay about double and lose the magnets, sensors and note tricks.</span><span data-lang="vi" hidden>Máy đọc thuần tốt hơn: màn hình lớn hơn Sticky và có đèn nền ấm/lạnh nên đọc trên giường được. Bạn trả gấp khoảng đôi và mất nam châm, cảm biến cùng trò ghi chú.</span></p>
+<p><strong><span data-lang="en">Who it is for</span><span data-lang="vi" hidden>Hợp với ai</span>:</strong> <span data-lang="en">Pocket readers who read after dark and want page buttons.</span><span data-lang="vi" hidden>Người đọc bỏ túi hay đọc tối và muốn nút chuyển trang.</span><br>
+<strong><span data-lang="en">Who should skip it</span><span data-lang="vi" hidden>Ai nên bỏ qua</span>:</strong> <span data-lang="en">Note-takers, fridge-dashboard people, tightest budgets.</span><span data-lang="vi" hidden>Người ghi chú, làm bảng tủ lạnh, ngân sách chặt nhất.</span></p>
+<p class="meta"><span data-lang="en">$99 — check current price</span><span data-lang="vi" hidden>99 USD — kiểm tra giá hiện tại</span> · <span data-lang="en">checked 18 Dec 2026</span><span data-lang="vi" hidden>kiểm tra 18/12/2026</span></p>
+<div class="btnrow"><a class="btn ghost small-btn" href="/dogear/compare/"><span data-lang="en">Compare</span><span data-lang="vi" hidden>So sánh</span></a><a class="btn ghost small-btn" href="https://www.xteink.com/" rel="noopener"><span data-lang="en">Check price</span><span data-lang="vi" hidden>Kiểm tra giá</span></a></div>
+</article><article class="card pick">
+<span class="tag"><span data-lang="en">Best mainstream reader</span><span data-lang="vi" hidden>Máy đọc phổ thông tốt nhất</span></span>
+<h3>Kindle Paperwhite (2024)</h3>
+<p><span data-lang="en">Still the easy answer for most people: 300 ppi, warm light, waterproof, weeks of battery and a real bookstore. It is bigger, closed, and not a pocket device.</span><span data-lang="vi" hidden>Vẫn là đáp án dễ cho đa số: 300 ppi, đèn ấm, chống nước, pin nhiều tuần và hiệu sách thật. Máy lớn hơn, đóng, và không phải thiết bị bỏ túi.</span></p>
+<p><strong><span data-lang="en">Who it is for</span><span data-lang="vi" hidden>Hợp với ai</span>:</strong> <span data-lang="en">Bookstore readers, night readers, anyone who wants zero setup.</span><span data-lang="vi" hidden>Người mua sách ở hiệu sách, đọc đêm, ai muốn không phải cài đặt gì.</span><br>
+<strong><span data-lang="en">Who should skip it</span><span data-lang="vi" hidden>Ai nên bỏ qua</span>:</strong> <span data-lang="en">Pocket-first readers, open-firmware tinkerers, DRM-free library owners who hate conversion.</span><span data-lang="vi" hidden>Người ưu tiên bỏ túi, thích firmware mở, chủ thư viện không DRM ghét chuyển đổi file.</span></p>
+<p class="meta"><span data-lang="en">Launched $159.99 — check current price</span><span data-lang="vi" hidden>Ra mắt 159,99 USD — kiểm tra giá hiện tại</span> · <span data-lang="en">checked 18 Dec 2026</span><span data-lang="vi" hidden>kiểm tra 18/12/2026</span></p>
+<div class="btnrow"><a class="btn ghost small-btn" href="/dogear/compare/"><span data-lang="en">Compare</span><span data-lang="vi" hidden>So sánh</span></a><a class="btn ghost small-btn" href="https://www.amazon.com/s?k=Kindle+Paperwhite" rel="noopener"><span data-lang="en">Check price</span><span data-lang="vi" hidden>Kiểm tra giá</span></a></div>
+</article></div>
+<p><a href="/dogear/best-pocket-epaper/"><span data-lang="en">The full best-pocket-e-paper guide, with runners-up and second-hand notes</span><span data-lang="vi" hidden>Bài hướng dẫn đầy đủ, kèm á quân và ghi chú mua cũ</span> →</a></p></section>
+
+<section class="block compare-teaser"><h2><span data-lang="en">Compare before you decide</span><span data-lang="vi" hidden>So sánh trước khi quyết định</span></h2>
+<p><span data-lang="en">Six devices, one filterable table: frontlight, open firmware, Vietnamese support, battery, price. No buy buttons in the table.</span><span data-lang="vi" hidden>Sáu máy, một bảng lọc được: đèn nền, firmware mở, hỗ trợ tiếng Việt, pin, giá. Bảng không có nút mua.</span></p>
+<p><a class="btn ghost" href="/dogear/compare/"><span data-lang="en">Open the comparison table</span><span data-lang="vi" hidden>Mở bảng so sánh</span></a></p></section>
+
+<section class="block"><h2><span data-lang="en">Latest reviews and guides</span><span data-lang="vi" hidden>Đánh giá và hướng dẫn mới nhất</span></h2>
+<div class="cards">
+<article class="card"><span class="tag"><span data-lang="en">Review</span><span data-lang="vi" hidden>Đánh giá</span></span><h3><a class="title" href="/dogear/reviews/reterminal-sticky/">reTerminal Sticky <span data-lang="en">review: recommended, with caveats</span><span data-lang="vi" hidden>đánh giá: nên mua, có lưu ý</span></a></h3><p><span data-lang="en">Verdict first, then the trade-offs: no frontlight, monochrome, small screen, and why it still earns a pocket.</span><span data-lang="vi" hidden>Kết luận trước, rồi các đánh đổi: không đèn nền, đơn sắc, màn hình nhỏ, và vì sao nó vẫn đáng một chỗ trong túi.</span></p><p class="meta"><span data-lang="en">Updated 18 Dec 2026</span><span data-lang="vi" hidden>Cập nhật 18/12/2026</span></p></article>
+<article class="card">
+<h3><a class="title" href="/dogear/guides/install-crossnext/"><span data-lang="en">Installing CrossNext on reTerminal Sticky</span><span data-lang="vi" hidden>Cài CrossNext lên reTerminal Sticky</span></a></h3>
+<p><span data-lang="en">A calm, step-by-step walkthrough: which file to download, how to flash it with esptool.py or straight from your browser, and what to expect on first boot.</span><span data-lang="vi" hidden>Hướng dẫn từng bước, nhẹ nhàng: tải file nào, flash bằng esptool.py hoặc ngay từ trình duyệt ra sao, và lần khởi động đầu tiên sẽ như thế nào.</span></p>
+<p class="meta">8 <span data-lang="en">min read</span><span data-lang="vi" hidden>phút đọc</span></p>
+</article><article class="card">
+<h3><a class="title" href="/dogear/guides/getting-books-on/"><span data-lang="en">Getting books onto your Sticky</span><span data-lang="vi" hidden>Đưa sách vào Sticky của bạn</span></a></h3>
+<p><span data-lang="en">Five honest ways to fill the library: microSD copy, Wi-Fi transfer, WebDAV, Calibre, and OPDS catalogs, plus the small habits that keep a collection tidy.</span><span data-lang="vi" hidden>Năm cách đưa sách vào thư viện: chép qua thẻ microSD, truyền qua Wi-Fi, WebDAV, Calibre và danh mục OPDS, cùng những thói quen nhỏ giúp bộ sưu tập luôn gọn gàng.</span></p>
+<p class="meta">7 <span data-lang="en">min read</span><span data-lang="vi" hidden>phút đọc</span></p>
+</article><article class="card">
+<h3><a class="title" href="/dogear/guides/using-crossnext-daily/"><span data-lang="en">Using CrossNext day to day</span><span data-lang="vi" hidden>Dùng CrossNext hằng ngày</span></a></h3>
+<p><span data-lang="en">Language, typography, bookmarks, sleep-screen highlights, the study suite, and the Apps &amp; Games shelf: the everyday shape of life with a small calm reader.</span><span data-lang="vi" hidden>Ngôn ngữ, trình bày chữ, dấu trang, đoạn trích trên màn hình ngủ, bộ công cụ học tập và kệ Apps &amp; Games: hình dáng thường ngày của cuộc sống cùng một chiếc máy đọc sách nhỏ tĩnh lặng.</span></p>
+<p class="meta">6 <span data-lang="en">min read</span><span data-lang="vi" hidden>phút đọc</span></p>
+</article>
+</div>
+<p><a href="/dogear/reviews/"><span data-lang="en">All reviews</span><span data-lang="vi" hidden>Mọi đánh giá</span></a> · <a href="/dogear/guides/"><span data-lang="en">All guides</span><span data-lang="vi" hidden>Mọi hướng dẫn</span></a></p></section>
 
 <section class="block"><h2><span data-lang="en">Latest from the blog</span><span data-lang="vi" hidden>Bài mới nhất từ blog</span></h2>
 <div class="cards"><article class="card" data-category="stories" data-search="why i built crossnext for the sticky vì sao tôi làm crossnext cho sticky the reterminal sticky was designed as a magnetic note display. i kept looking at its small epaper screen and thinking it wanted to be a quiet pocket reader instead. reterminal sticky được thiết kế như một màn hình ghi chú có nam châm. tôi cứ nhìn màn hình epaper nhỏ của nó và nghĩ rằng nó hợp làm một máy đọc sách bỏ túi yên tĩnh hơn. stories">
@@ -68,31 +120,40 @@
 </article></div>
 <p><a href="/dogear/blog/"><span data-lang="en">All posts</span><span data-lang="vi" hidden>Tất cả bài viết</span> →</a></p></section>
 
-<section class="block"><h2><span data-lang="en">Devices I am exploring</span><span data-lang="vi" hidden>Thiết bị mình đang tìm hiểu</span></h2>
-<p class="muted"><span data-lang="en">A notebook, not a shop shelf. The Sticky is the device I use and build for today; the rest are directions this site will grow into, one honest note at a time.</span><span data-lang="vi" hidden>Đây là sổ ghi chép, không phải kệ hàng. Sticky là máy mình đang dùng và phát triển hôm nay; phần còn lại là hướng trang này sẽ mở rộng dần, từng ghi chép thẳng thắn một.</span></p>
-<div class="cards">
-<div class="card"><span class="tag"><span data-lang="en">Now</span><span data-lang="vi" hidden>Hiện tại</span></span><h3><a class="title" href="/dogear/sticky/">reTerminal Sticky</a></h3><p><span data-lang="en">Magnetic e-paper notes, and with CrossNext, a pocket reader.</span><span data-lang="vi" hidden>Ghi chú giấy điện tử có nam châm, và với CrossNext là máy đọc sách bỏ túi.</span></p></div>
-<div class="card"><span class="tag"><span data-lang="en">Exploring</span><span data-lang="vi" hidden>Đang tìm hiểu</span></span><h3>reTerminal E1001 / E1002</h3><p><span data-lang="en">Larger e-paper dashboards for calendars and home information.</span><span data-lang="vi" hidden>Bảng thông tin giấy điện tử lớn hơn cho lịch và thông tin trong nhà.</span></p></div>
-<div class="card"><span class="tag"><span data-lang="en">Exploring</span><span data-lang="vi" hidden>Đang tìm hiểu</span></span><h3><span data-lang="en">Pocket readers</span><span data-lang="vi" hidden>Máy đọc sách bỏ túi</span></h3><p><span data-lang="en">Xteink X4 and friends: tiny readers that ride on the back of a phone.</span><span data-lang="vi" hidden>Xteink X4 và các máy tương tự: máy đọc nhỏ xíu gắn sau điện thoại.</span></p></div>
-<div class="card"><span class="tag"><span data-lang="en">Later</span><span data-lang="vi" hidden>Sau này</span></span><h3><span data-lang="en">IoT & accessories</span><span data-lang="vi" hidden>IoT và phụ kiện</span></h3><p><span data-lang="en">Sensors, cases, stands and the small things around calm screens.</span><span data-lang="vi" hidden>Cảm biến, ốp, chân đế và những thứ nhỏ quanh màn hình tĩnh.</span></p></div>
-</div></section>
+<section class="block crossnext-strip"><h2>CrossNext</h2>
+<div data-lang="en"><p>The free firmware I maintain turns the Sticky into a reader and study tool: EPUB/TXT/Markdown/XTC, English/Vietnamese/Spanish, flashcards, sleep-screen highlights and apps on demand. Listed on <a href="https://www.seeedstudio.com/sticky/playground/crossnext-sticky/" rel="noopener">Seeed's Sticky Playground</a>, developed in the open on <a href="https://github.com/loitq07/CrossNext-for-Sticky" rel="noopener">GitHub</a>.</p></div><div data-lang="vi" hidden><p>Firmware miễn phí mình phát triển biến Sticky thành máy đọc sách và công cụ học tập: EPUB/TXT/Markdown/XTC, Anh/Việt/Tây Ban Nha, thẻ ghi nhớ, highlight màn hình ngủ và ứng dụng theo nhu cầu. Được giới thiệu trên <a href="https://www.seeedstudio.com/sticky/playground/crossnext-sticky/" rel="noopener">Sticky Playground của Seeed</a>, phát triển công khai trên <a href="https://github.com/loitq07/CrossNext-for-Sticky" rel="noopener">GitHub</a>.</p></div>
+<p><a href="/dogear/guides/install-crossnext/"><span data-lang="en">Install CrossNext</span><span data-lang="vi" hidden>Cài CrossNext</span></a> · <a href="/dogear/blog/crossnext-app-store-update/"><span data-lang="en">What is new</span><span data-lang="vi" hidden>Có gì mới</span></a></p></section>
+
+<section class="block"><h2><span data-lang="en">Who writes this</span><span data-lang="vi" hidden>Ai viết trang này</span></h2>
+<aside class="authorbox"><div class="avatar" aria-hidden="true">L</div><div>
+<strong>Lợi</strong> · <span data-lang="en">CrossNext maintainer</span><span data-lang="vi" hidden>người phát triển CrossNext</span>
+<p><span data-lang="en">Indie developer in Vietnam. I build CrossNext, the free reader firmware for the reTerminal Sticky, and write about e-paper devices honestly, including where rivals win.</span><span data-lang="vi" hidden>Lập trình viên độc lập ở Việt Nam. Mình làm CrossNext, firmware đọc sách miễn phí cho reTerminal Sticky, và viết thẳng thắn về thiết bị giấy điện tử, kể cả nơi máy đối thủ thắng.</span>
+<a href="/dogear/about/"><span data-lang="en">About</span><span data-lang="vi" hidden>Giới thiệu</span></a> · <a href="/dogear/how-i-test/"><span data-lang="en">How I test</span><span data-lang="vi" hidden>Cách mình kiểm tra</span></a></p>
+</div></aside></section>
+
+<section class="block rss-strip"><h2><span data-lang="en">Follow along, quietly</span><span data-lang="vi" hidden>Theo dõi, một cách yên tĩnh</span></h2>
+<p><span data-lang="en">No daily news, no popups. New reviews, guides and CrossNext notes appear in the RSS feed; an email newsletter will only start if there is something worth sending monthly.</span><span data-lang="vi" hidden>Không tin tức hằng ngày, không cửa sổ bật lên. Đánh giá, hướng dẫn và ghi chép CrossNext mới sẽ có trong RSS; bản tin email chỉ bắt đầu khi có điều đáng gửi mỗi tháng.</span></p>
+<p><a class="btn ghost" href="/dogear/feed.xml">RSS <span data-lang="en">feed</span><span data-lang="vi" hidden></span></a> <a class="btn ghost" href="/dogear/deals/"><span data-lang="en">Monthly price notes</span><span data-lang="vi" hidden>Ghi chú giá hằng tháng</span></a></p></section>
 <section class="getone"><div data-lang="en"><h2>Where to get one</h2>
 <p>If the Sticky sounds like your kind of device, it is sold by Seeed Studio. I maintain the free CrossNext firmware for it, and the link below is my affiliate link: buying through it earns me a small commission at no extra cost to you, and it helps support CrossNext development. The code <strong>F4YQTP65</strong> takes 5% off at checkout.</p></div><div data-lang="vi" hidden><h2>Mua ở đâu</h2>
 <p>Nếu Sticky hợp với bạn, máy do Seeed Studio bán. Mình phát triển firmware CrossNext miễn phí cho máy này, và link dưới đây là link affiliate của mình: bạn mua qua link đó thì mình được một khoản hoa hồng nhỏ, giá bạn trả không đổi, và khoản này giúp mình tiếp tục làm CrossNext. Mã <strong>F4YQTP65</strong> giảm 5% khi thanh toán.</p></div>
+<p class="small muted"><span data-lang="en">Affiliate disclosure: the link below is an affiliate link and the code is my affiliate code. Prices change; check the current price on Seeed before ordering.</span><span data-lang="vi" hidden>Công khai affiliate: link dưới đây là link affiliate và mã dưới đây là mã affiliate của mình. Giá có thể thay đổi; hãy kiểm tra giá hiện tại trên Seeed trước khi đặt hàng.</span></p>
 <div class="coupon"><code>F4YQTP65</code>
 <button class="btn ghost" type="button" data-copy="F4YQTP65"><span data-lang="en">Copy code</span><span data-lang="vi" hidden>Sao chép mã</span></button>
 <a class="btn" href="https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html?sensecap_affiliate=ErLqLjn&referring_service=link" rel="sponsored noopener"><span data-lang="en">reTerminal Sticky on Seeed Studio</span><span data-lang="vi" hidden>reTerminal Sticky trên Seeed Studio</span></a>
 </div>
-<p class="small muted"><span data-lang="en">Affiliate disclosure: the link above is an affiliate link and the code is my affiliate code. Prices change; check the current price on Seeed before ordering.</span><span data-lang="vi" hidden>Công khai affiliate: link trên là link affiliate và mã trên là mã affiliate của mình. Giá có thể thay đổi; hãy kiểm tra giá hiện tại trên Seeed trước khi đặt hàng.</span></p>
 </section>
 </div></main>
 <footer class="site"><div class="wrap">
 <div class="cols">
 <div><strong>Dogear</strong><br><span data-lang="en">Notes on e-paper reading, honest device comparisons and CrossNext</span><span data-lang="vi" hidden>Ghi chép về đọc sách trên giấy điện tử, so sánh máy thẳng thắn và CrossNext</span></div>
-<div><div><a href="/dogear/"><span data-lang="en">Home</span><span data-lang="vi" hidden>Trang chủ</span></a></div><div><a href="/dogear/sticky/"><span data-lang="en">Sticky</span><span data-lang="vi" hidden>Sticky</span></a></div><div><a href="/dogear/compare/"><span data-lang="en">Compare</span><span data-lang="vi" hidden>So sánh</span></a></div><div><a href="/dogear/guides/"><span data-lang="en">Guides</span><span data-lang="vi" hidden>Hướng dẫn</span></a></div><div><a href="/dogear/blog/"><span data-lang="en">Blog</span><span data-lang="vi" hidden>Blog</span></a></div><div><a href="/dogear/about/"><span data-lang="en">About</span><span data-lang="vi" hidden>Giới thiệu</span></a></div></div>
+<div><div><a href="/dogear/best-pocket-epaper/"><span data-lang="en">Best</span><span data-lang="vi" hidden>Tốt nhất</span></a></div><div><a href="/dogear/compare/"><span data-lang="en">Compare</span><span data-lang="vi" hidden>So sánh</span></a></div><div><a href="/dogear/reviews/"><span data-lang="en">Reviews</span><span data-lang="vi" hidden>Đánh giá</span></a></div><div><a href="/dogear/guides/"><span data-lang="en">Guides</span><span data-lang="vi" hidden>Hướng dẫn</span></a></div><div><a href="/dogear/blog/"><span data-lang="en">Blog</span><span data-lang="vi" hidden>Blog</span></a></div><div><a href="/dogear/about/"><span data-lang="en">About</span><span data-lang="vi" hidden>Giới thiệu</span></a></div></div>
 <div>
 <div><a href="https://github.com/loitq07/CrossNext-for-Sticky" rel="noopener">CrossNext <span data-lang="en">on GitHub</span><span data-lang="vi" hidden>trên GitHub</span></a></div>
 <div><a href="https://www.seeedstudio.com/sticky/playground/crossnext-sticky/" rel="noopener">Seeed Sticky Playground</a></div>
+<div><a href="/dogear/how-i-test/"><span data-lang="en">How I test</span><span data-lang="vi" hidden>Cách mình kiểm tra</span></a></div>
+<div><a href="/dogear/deals/"><span data-lang="en">Price notes</span><span data-lang="vi" hidden>Ghi chú giá</span></a></div>
+<div><a href="/dogear/feed.xml">RSS</a></div>
 </div>
 </div>
 <p class="small"><span data-lang="en">Some links on this site are affiliate links. If you buy through them I may earn a small commission at no extra cost to you. Prices and specs were checked on 18 Dec 2026 and can change; always check the current price before buying.</span><span data-lang="vi" hidden>Một số link trên trang này là link affiliate. Nếu bạn mua qua các link đó, mình có thể nhận một khoản hoa hồng nhỏ mà giá bạn trả không đổi. Giá và thông số được kiểm tra ngày 18/12/2026 và có thể thay đổi; hãy kiểm tra giá hiện tại trước khi mua.</span></p>
