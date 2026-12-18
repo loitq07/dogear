@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://loitq07.github.io/dogear/sitemap.xml
