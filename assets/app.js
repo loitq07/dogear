@@ -65,14 +65,19 @@
   var boxes=document.querySelectorAll('[data-compare-filter]');
   var rows=document.querySelectorAll('[data-device]');
   if(!boxes.length||!rows.length)return;
+  var groupSel=document.querySelector('[data-compare-group]');
   function run(){
     var want={};boxes.forEach(function(b){want[b.getAttribute('data-compare-filter')]=b.checked;});
+    var group=groupSel?groupSel.value:'all';
     var shown=0;
     rows.forEach(function(r){
       var ok=true;
-      if(want.frontlight&&r.getAttribute('data-frontlight')!=='1')ok=false;
-      if(want.open&&r.getAttribute('data-open')!=='1')ok=false;
-      if(want.budget&&parseFloat(r.getAttribute('data-price'))>=100)ok=false;
+      if(group!=='all'&&r.getAttribute('data-group')!==group)ok=false;
+      ['frontlight','open','colour','android','viet'].forEach(function(k){
+        if(want[k]&&r.getAttribute('data-'+k)!=='1')ok=false;
+      });
+      if(want.budget100&&parseFloat(r.getAttribute('data-price'))>=100)ok=false;
+      if(want.budget200&&parseFloat(r.getAttribute('data-price'))>=200)ok=false;
       r.hidden=!ok;if(ok)shown++;
     });
     var c=document.querySelector('[data-compare-count]');
@@ -81,5 +86,6 @@
     if(e)e.hidden=shown>0;
   }
   boxes.forEach(function(b){b.addEventListener('change',run);});
+  if(groupSel)groupSel.addEventListener('change',run);
   run();
 })();
