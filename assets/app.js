@@ -60,3 +60,26 @@
     if(search)search.addEventListener('input',run);
   }
 })();
+// Compare database filters
+(function(){
+  var boxes=document.querySelectorAll('[data-compare-filter]');
+  var rows=document.querySelectorAll('[data-device]');
+  if(!boxes.length||!rows.length)return;
+  function run(){
+    var want={};boxes.forEach(function(b){want[b.getAttribute('data-compare-filter')]=b.checked;});
+    var shown=0;
+    rows.forEach(function(r){
+      var ok=true;
+      if(want.frontlight&&r.getAttribute('data-frontlight')!=='1')ok=false;
+      if(want.open&&r.getAttribute('data-open')!=='1')ok=false;
+      if(want.budget&&parseFloat(r.getAttribute('data-price'))>=100)ok=false;
+      r.hidden=!ok;if(ok)shown++;
+    });
+    var c=document.querySelector('[data-compare-count]');
+    if(c)c.textContent=shown+' / '+rows.length;
+    var e=document.querySelector('[data-compare-empty]');
+    if(e)e.hidden=shown>0;
+  }
+  boxes.forEach(function(b){b.addEventListener('change',run);});
+  run();
+})();
