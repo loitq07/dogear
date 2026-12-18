@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Battery care for an e-paper device">
+<rect width="800" height="500" fill="#efe7d6"/>
+<circle cx="660" cy="90" r="120" fill="#d8cdb4" opacity=".45"/>
+<circle cx="110" cy="430" r="90" fill="#d8cdb4" opacity=".4"/>
+<rect x="250" y="80" width="190" height="330" rx="22" fill="#fffdf8" stroke="#2f4636" stroke-width="5"/><rect x="268" y="98" width="154" height="260" rx="10" fill="none" stroke="#d8cdb4" stroke-width="3"/><rect x="276" y="138" width="138" height="11" rx="5" fill="#d8cdb4"/><rect x="276" y="168" width="92" height="11" rx="5" fill="#d8cdb4"/><rect x="276" y="198" width="138" height="11" rx="5" fill="#d8cdb4"/><rect x="276" y="228" width="92" height="11" rx="5" fill="#d8cdb4"/><rect x="276" y="258" width="138" height="11" rx="5" fill="#d8cdb4"/><rect x="276" y="288" width="92" height="11" rx="5" fill="#d8cdb4"/><rect x="520" y="190" width="170" height="86" rx="16" fill="none" stroke="#2f4636" stroke-width="7"/><rect x="690" y="216" width="20" height="34" rx="6" fill="#2f4636"/><rect x="534" y="204" width="104" height="58" rx="9" fill="#a85a2a"/><path d="M596 214 l-26 40 h22 l-14 30 40-46 h-24 z" fill="#fffdf8"/>
+</svg>

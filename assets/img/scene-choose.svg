@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Choosing between e-paper devices">
+<rect width="800" height="500" fill="#efe7d6"/>
+<circle cx="660" cy="90" r="120" fill="#d8cdb4" opacity=".45"/>
+<circle cx="110" cy="430" r="90" fill="#d8cdb4" opacity=".4"/>
+<path d="M400 110 v300" stroke="#2f4636" stroke-width="10" stroke-linecap="round"/><path d="M400 140 h190 l34 34-34 34 H400 z" fill="#a85a2a"/><path d="M400 240 H210 l-34 34 34 34 h190 z" fill="#2f4636"/><circle cx="400" cy="96" r="18" fill="#fffdf8" stroke="#2f4636" stroke-width="6"/><rect x="310" y="410" width="180" height="20" rx="10" fill="#d8cdb4"/>
+</svg>

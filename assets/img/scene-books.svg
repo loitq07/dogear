@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A pocket reader on a stack of books">
+<rect width="800" height="500" fill="#efe7d6"/>
+<circle cx="660" cy="90" r="120" fill="#d8cdb4" opacity=".45"/>
+<circle cx="110" cy="430" r="90" fill="#d8cdb4" opacity=".4"/>
+<rect x="310" y="60" width="190" height="340" rx="22" fill="#fffdf8" stroke="#2f4636" stroke-width="5"/><rect x="328" y="78" width="154" height="270" rx="10" fill="none" stroke="#d8cdb4" stroke-width="3"/><rect x="336" y="118" width="138" height="11" rx="5" fill="#d8cdb4"/><rect x="336" y="148" width="92" height="11" rx="5" fill="#d8cdb4"/><rect x="336" y="178" width="138" height="11" rx="5" fill="#d8cdb4"/><rect x="336" y="208" width="92" height="11" rx="5" fill="#d8cdb4"/><rect x="336" y="238" width="138" height="11" rx="5" fill="#d8cdb4"/><rect x="336" y="268" width="92" height="11" rx="5" fill="#d8cdb4"/><rect x="336" y="298" width="138" height="11" rx="5" fill="#d8cdb4"/><rect x="336" y="328" width="92" height="11" rx="5" fill="#d8cdb4"/><rect x="150" y="392" width="500" height="26" rx="8" fill="#2f4636"/><rect x="185" y="362" width="430" height="26" rx="8" fill="#a85a2a"/><rect x="220" y="332" width="360" height="26" rx="8" fill="#d8cdb4"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Installing firmware on a pocket e-paper device">
+<rect width="800" height="500" fill="#efe7d6"/>
+<circle cx="660" cy="90" r="120" fill="#d8cdb4" opacity=".45"/>
+<circle cx="110" cy="430" r="90" fill="#d8cdb4" opacity=".4"/>
+<rect x="300" y="70" width="200" height="360" rx="22" fill="#fffdf8" stroke="#2f4636" stroke-width="5"/><rect x="318" y="88" width="164" height="290" rx="10" fill="none" stroke="#d8cdb4" stroke-width="3"/><rect x="326" y="128" width="148" height="11" rx="5" fill="#d8cdb4"/><rect x="326" y="158" width="102" height="11" rx="5" fill="#d8cdb4"/><rect x="326" y="188" width="148" height="11" rx="5" fill="#d8cdb4"/><rect x="326" y="218" width="102" height="11" rx="5" fill="#d8cdb4"/><rect x="326" y="248" width="148" height="11" rx="5" fill="#d8cdb4"/><rect x="326" y="278" width="102" height="11" rx="5" fill="#d8cdb4"/><rect x="326" y="308" width="148" height="11" rx="5" fill="#d8cdb4"/><circle cx="400.0" cy="404" r="10" fill="#a85a2a"/><path d="M400 430 v34 M372 464 h56" stroke="#2f4636" stroke-width="7" stroke-linecap="round"/><rect x="378" y="452" width="44" height="26" rx="6" fill="#a85a2a"/><path d="M250 150 l-60 40 M550 150 l60 40" stroke="#a85a2a" stroke-width="7" stroke-linecap="round"/>
+</svg>
